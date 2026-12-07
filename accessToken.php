@@ -1,7 +1,7 @@
 <?php
 // Replace these with your Sandbox app credentials from the Daraja Developer Portal
-$consumerKey = "KBiZAODrP1lREh3nBl8gAnacaqDZc2TAPNJuGYzUrAQAz7An";
-$consumerSecret = "FFiyVWavi6X9wFvraQbEBvVNDeMUswvDSMhFC4BXj4SGEe7nd4G8A4Y7pPbRXZv3";
+$consumerKey = "zxSowd0Df7qeKwhvgxXpeOeS4DTMrqpZ4yMTgho0PwzdbBeF";
+$consumerSecret = "GXtrx0XxLxJOF0fU6xM6GOYfqbtO9MZlXkKehzn6N12YBHcqtSCyauIyx68dUZ57";
 
 // ACCESS TOKEN URL
 $access_token_url = 'https://sandbox.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials';
