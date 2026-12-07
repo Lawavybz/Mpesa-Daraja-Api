@@ -36,29 +36,29 @@ curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
 curl_setopt($curl, CURLOPT_POST, true);
 curl_setopt($curl, CURLOPT_POSTFIELDS, $data_string);
 
-echo $curl_response = curl_exec($curl);
+$curl_response = curl_exec($curl);
 curl_close($curl);
 
-//$data_to = json_decode($curl_response);
+$data_to = json_decode($curl_response);
 
-//if (isset($data_to->ResultCode)) {
-    //$ResultCode = $data_to->ResultCode;
+if (isset($data_to->ResultCode)) {
+    $ResultCode = $data_to->ResultCode;
 
-    //if ($ResultCode == '1037') {
-        //$message = "Timeout in completing transaction";
-    //} elseif ($ResultCode == '1032') {
-        //$message = "Transaction has cancelled by user";
-    //} elseif ($ResultCode == '1') {
-        //$message = "The balance is insufficient for the transaction";
-    //} elseif ($ResultCode == '0') {
-        //$message = "The transaction is successfully";
-    //} else {
-        //$message = $data_to->ResultDesc ?? "Transaction status code: " . $ResultCode;
-    //}
+    if ($ResultCode == '1037') {
+        $message = "Timeout in completing transaction";
+    } elseif ($ResultCode == '1032') {
+        $message = "Transaction has cancelled by user";
+    } elseif ($ResultCode == '1') {
+        $message = "The balance is insufficient for the transaction";
+    } elseif ($ResultCode == '0') {
+        $message = "The transaction is successfully";
+    } else {
+        $message = $data_to->ResultDesc ?? "Transaction status code: " . $ResultCode;
+    }
 
-    //echo $message;
-//} else {
+    echo $message;
+} else {
     // Print raw response if ResultCode isn't present (e.g., invalid CheckoutRequestID or still processing)
-    //echo $curl_response;
-//}
+    echo $curl_response;
+}
 ?>
