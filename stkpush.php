@@ -17,7 +17,7 @@ $PartyB = $BusinessShortCode;
 $AccountReference = 'DarajaTest';
 $TransactionDesc = 'STK Push Test';
 $Amount = 1; // 1 KES for testing
-$CallBackURL = 'https://souls-hans-meant-sin.trycloudflare.com/callback.php';
+$CallBackURL = 'https://interactive-ownership-comply-ascii.trycloudflare.com/callback.php';
 
 $stkpushheader = [
     'Content-Type: application/json',
