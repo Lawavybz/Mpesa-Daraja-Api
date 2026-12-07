@@ -12,7 +12,7 @@ $Timestamp = date('YmdHis');
 $Password = base64_encode($BusinessShortCode . $passkey . $Timestamp);
 
 // Transaction details (replace with your Safaricom number in 2547XXXXXXXX format)
-$PartyA = '254740790360'; 
+$PartyA = '254740790360';
 $PartyB = $BusinessShortCode;
 $AccountReference = 'DarajaTest';
 $TransactionDesc = 'STK Push Test';
@@ -45,8 +45,17 @@ curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
 curl_setopt($curl, CURLOPT_POST, true);
 curl_setopt($curl, CURLOPT_POSTFIELDS, json_encode($curl_post_data));
 
-$curl_response = curl_exec($curl);
+echo $curl_response = curl_exec($curl);
 curl_close($curl);
 
-echo $curl_response;
+// Decode response and output CheckoutRequestID when accepted
+$data = json_decode($curl_response);
+$CheckoutRequestID = $data->CheckoutRequestID;
+$ResponseCode = $data->ResponseCode;
+
+if ($ResponseCode == "0") {
+    echo "The CheckoutRequestID for this transaction is:" .$CheckoutRequestID;
+} else {
+    echo "Error initiating STK Push: " . $data->ResponseDescription;
+}
 ?>
