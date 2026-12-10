@@ -14,11 +14,7 @@ $Amount = $amountsend;
 $PartyA = $BusinessShortCode;
 $PartyB = $phone;
 $Remarks = 'Umeskia Withdrawal';
-
-//The public endpoint Safaricom POSTs to if the request sits in Daraja's processing queue too long and times out before being processed
 $QueueTimeOutURL = 'https://1c95-105-161-14-223.ngrok-free.app/MPEsa-Daraja-Api/b2cCallbackurl.php';
-
-//The public endpoint Safaricom POSTs to once the B2C transfer finishes processing
 $ResultURL = 'https://1c95-105-161-14-223.ngrok-free.app/MPEsa-Daraja-Api/dataMaxcallbackurl.php';
 $Occasion = 'Online Payment';
 /* Main B2C Request to the API */

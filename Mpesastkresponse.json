@@ -1,1 +1,113 @@
-{"Body":{"stkCallback":{"MerchantRequestID":"8f38-49f8-9be4-b87d691148b43584234","CheckoutRequestID":"ws_CO_081220262122534740790360","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1.00},{"Name":"MpesaReceiptNumber","Value":"UL8P058V58"},{"Name":"Balance","Value":0.00},{"Name":"TransactionDate","Value":20261208212309},{"Name":"PhoneNumber","Value":254740790360}]}}}}
+{
+    "Body": {
+        "stkCallback": {
+            "MerchantRequestID": "8f38-49f8-9be4-b87d691148b43584234",
+            "CheckoutRequestID": "ws_CO_081220262122534740790360",
+            "ResultCode": 0,
+            "ResultDesc": "The service request is processed successfully.",
+            "CallbackMetadata": {
+                "Item": [
+                    {
+                        "Name": "Amount",
+                        "Value": 1.00
+                    },
+                    {
+                        "Name": "MpesaReceiptNumber",
+                        "Value": "UL8P058V58"
+                    },
+                    {
+                        "Name": "Balance",
+                        "Value": 0.00
+                    },
+                    {
+                        "Name": "TransactionDate",
+                        "Value": 20261208212309
+                    },
+                    {
+                        "Name": "PhoneNumber",
+                        "Value": 254740790360
+                    }
+                ]
+            }
+        }
+    }
+}
+
+{
+    "Body": {
+        "stkCallback": {
+            "MerchantRequestID": "ac7b-470b-8df7-23ab3cef38273165958",
+            "CheckoutRequestID": "ws_CO_081220262300346740790360",
+            "ResultCode": 0,
+            "ResultDesc": "The service request is processed successfully.",
+            "CallbackMetadata": {
+                "Item": [
+                    {
+                        "Name": "Amount",
+                        "Value": 1.00
+                    },
+                    {
+                        "Name": "MpesaReceiptNumber",
+                        "Value": "UL8P05964E"
+                    },
+                    {
+                        "Name": "Balance",
+                        "Value": 0.00
+                    },
+                    {
+                        "Name": "TransactionDate",
+                        "Value": 20261208230049
+                    },
+                    {
+                        "Name": "PhoneNumber",
+                        "Value": 254740790360
+                    }
+                ]
+            }
+        }
+    }
+}
+{
+    "Body": {
+        "stkCallback": {
+            "MerchantRequestID": "1cd1-46f5-af0b-8e330f1a2ac51452278",
+            "CheckoutRequestID": "ws_CO_101220260938595740790360",
+            "ResultCode": 0,
+            "ResultDesc": "The service request is processed successfully.",
+            "CallbackMetadata": {
+                "Item": [
+                    {
+                        "Name": "Amount",
+                        "Value": 1.00
+                    },
+                    {
+                        "Name": "MpesaReceiptNumber",
+                        "Value": "ULAP05F6ID"
+                    },
+                    {
+                        "Name": "Balance",
+                        "Value": 0.00
+                    },
+                    {
+                        "Name": "TransactionDate",
+                        "Value": 20261210093923
+                    },
+                    {
+                        "Name": "PhoneNumber",
+                        "Value": 254740790360
+                    }
+                ]
+            }
+        }
+    }
+}
+{
+    "Body": {
+        "stkCallback": {
+            "MerchantRequestID": "4e7d-425c-aa3e-9b62f1dcf8a23228474",
+            "CheckoutRequestID": "ws_CO_101220260940510740790360",
+            "ResultCode": 1,
+            "ResultDesc": "The balance is insufficient for the transaction."
+        }
+    }
+}

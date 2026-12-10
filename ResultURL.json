@@ -1,0 +1,16 @@
+{
+    "Result": {
+        "ResultType": 0,
+        "ResultCode": 2032,
+        "ResultDesc": "The transaction receipt number does not exist.",
+        "OriginatorConversationID": "3afb-44d8-a0d4-d78e3fb9afdc1576555",
+        "ConversationID": "AG_20261210_010010680t4ms6i4pvyo",
+        "TransactionID": "ULA1000000",
+        "ReferenceData": {
+            "ReferenceItem": {
+                "Key": "Occasion",
+                "Value": "OK"
+            }
+        }
+    }
+}
