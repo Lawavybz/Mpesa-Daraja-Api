@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS mpesa;
+USE mpesa;
+
+CREATE TABLE IF NOT EXISTS transactions (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    MerchantRequestID VARCHAR(100) NOT NULL,
+    CheckoutRequestID VARCHAR(100) NOT NULL,
+    ResultCode INT NOT NULL,
+    Amount DECIMAL(10,2) NOT NULL,
+    MpesaReceiptNumber VARCHAR(50) NOT NULL,
+    PhoneNumber VARCHAR(20) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
