@@ -14,3 +14,65 @@
         }
     }
 }
+{
+    "Result": {
+        "ResultType": 0,
+        "ResultCode": 0,
+        "ResultDesc": "The service request is processed successfully.",
+        "OriginatorConversationID": "8f38-49f8-9be4-b87d691148b43659265",
+        "ConversationID": "AG_20261210_010020020tuvyjfuvsvl",
+        "TransactionID": "ULA0000000",
+        "ResultParameters": {
+            "ResultParameter": [
+                {
+                    "Key": "ActionType",
+                    "Value": "AccountBalance"
+                },
+                {
+                    "Key": "AccountBalance",
+                    "Value": "Working Account|KES|910762.00|910762.00|0.00|0.00&Utility Account|KES|3265905.88|3265905.88|0.00|0.00&Charges Paid Account|KES|-1925.00|-1925.00|0.00|0.00&Merchant Account|KES|0.00|0.00|0.00|0.00&Organization Settlement Account|KES|0.00|0.00|0.00|0.00"
+                },
+                {
+                    "Key": "BOCompletedTime",
+                    "Value": 20261210135550
+                }
+            ]
+        },
+        "ReferenceData": {
+            "ReferenceItem": {
+                "Key": "QueueTimeoutURL"
+            }
+        }
+    }
+}
+{
+    "Result": {
+        "ResultType": 0,
+        "ResultCode": "R000002",
+        "ResultDesc": "The OriginalTransactionID is invalid.",
+        "OriginatorConversationID": "135b-4679-8ea6-1c3dca88c6a43568797",
+        "ConversationID": "AG_20261210_010010900v2qw5y1o599",
+        "TransactionID": "ULA1000000",
+        "ReferenceData": {
+            "ReferenceItem": {
+                "Key": "QueueTimeoutURL",
+                "Value": "https:\/\/internalsandbox.safaricom.co.ke\/mpesa\/reversalresults\/v1\/submit"
+            }
+        }
+    }
+}{
+    "Result": {
+        "ResultType": 0,
+        "ResultCode": "R000002",
+        "ResultDesc": "The OriginalTransactionID is invalid.",
+        "OriginatorConversationID": "1cd1-46f5-af0b-8e330f1a2ac51465989",
+        "ConversationID": "AG_20261210_010010330v303xjgcr9d",
+        "TransactionID": "ULA1000000",
+        "ReferenceData": {
+            "ReferenceItem": {
+                "Key": "QueueTimeoutURL",
+                "Value": "https:\/\/internalsandbox.safaricom.co.ke\/mpesa\/reversalresults\/v1\/submit"
+            }
+        }
+    }
+}
